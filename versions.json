@@ -1,0 +1,9 @@
+[
+    {
+        "tag":  "v2026.12.26.1",
+        "published":  "2026-12-26T09:00:00Z",
+        "notes":  "First version that updates itself from GitHub. Thin scroll bar in Settings; Settings hides with the chat.",
+        "url":  "https://github.com/redone310413/MessengerWin-releases/releases/download/v2026.12.26.1/MessengerWin.zip",
+        "sha256":  "03c22d7cb2c34ab35fcd3e9af4aaca133863999f1c3537e6e2126964500edfbd"
+    }
+]
